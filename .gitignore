@@ -1,0 +1,7 @@
+
+.venv/
+__pycache__/
+*.pyc
+layout_*.png
+
+visual_*.png

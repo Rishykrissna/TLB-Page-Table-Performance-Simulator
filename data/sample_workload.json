@@ -1,0 +1,6 @@
+{
+  "description": "Small reproducible workload for classroom demonstration",
+  "address_space": 64,
+  "page_size": 16,
+  "addresses": [3, 19, 3, 35, 19, 3, 51]
+}

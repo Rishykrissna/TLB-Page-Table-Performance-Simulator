@@ -1,0 +1,7 @@
+pandas>=2.0,<4
+matplotlib>=3.7,<4
+PySide6>=6.7,<7
+pyqtgraph>=0.13,<1
+# Kept for the existing standalone modules/visualization tests; the desktop UI uses PyQtGraph and Matplotlib.
+plotly>=5.20,<7
+pytest>=8,<9
