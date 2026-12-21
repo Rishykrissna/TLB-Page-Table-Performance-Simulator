@@ -1,7 +1,15 @@
+# Dependency manifest for the TLB and Page Table Performance Simulator.
+# Install the listed packages from the project folder with:
+# python -m pip install -r requirements.txt
+#
+# pandas provides DataFrame-backed translation traces and memory/performance tables.
 pandas>=2.0,<4
+# matplotlib and pyqtgraph provide charts and interactive desktop visualizations.
 matplotlib>=3.7,<4
-PySide6>=6.7,<7
 pyqtgraph>=0.13,<1
-# Kept for the existing standalone modules/visualization tests; the desktop UI uses PyQtGraph and Matplotlib.
+# PySide6 provides the native cross-platform desktop user interface.
+PySide6>=6.7,<7
+# Plotly supports the standalone modules/visualization helpers and their tests.
 plotly>=5.20,<7
+# pytest runs the project's automated unit and visualization tests.
 pytest>=8,<9
